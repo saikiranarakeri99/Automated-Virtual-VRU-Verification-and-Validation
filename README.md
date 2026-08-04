@@ -12,7 +12,7 @@ V&V - Verification & Validation <br />
 ADS - Automated Driving Systems<br />
 AEB - Automatic Emergency Braking<br />
 KPI - Key Performance Indicator<br />
-ODD - Operational Design Domain.<br />
+ODD - Operational Design Domain<br />
 
 <h3>Overview</h3>
 This repository contains the implementation developed for the the verification and validation of autonomous driving systems using CARLA-UE5.
@@ -53,25 +53,25 @@ Automation: Python generation file -> execute -> simulate -> log data -> KPI val
 
 <h3>Scenario Types:</h3>
 
-**Outdoor Scenarios** <br />
-- Single VRU crossing<br />
-- Multiple VRU interactions<br />
-- Occluded VRU scenarios<br />
-- Speed variation scenarios<br />
+**Outdoor Scenarios**
+- Single VRU crossing
+- Multiple VRU interactions
+- Occluded VRU scenarios
+- Speed variation scenarios
 
-**Indoor Scenarios**<br />
-- Warehouse  environment<br />
-- Static obstacle detection<br />
-- Occluded VRU  detection<br />
+**Indoor Scenarios**
+- Warehouse  environment
+- Static obstacle detection
+- Occluded VRU  detection
 
-<h3>Research Contributions</h3><br />
+<h3>Research Contributions</h3>
 - An automated V&V workflow for CARLA UE5.<br />
 - Automated OpenSCENARIO parameterization and scenario execution.<br />
 - Automated Data logging and KPI evaluation.<br />
 - Indoor VRU validation scenarios.<br />
 - A reusable open-source framework for future development and research.<br />
 
-<h3>Current Limitations</h3><br />
+<h3>Current Limitations</h3>
 - Undesirable vehicle braking profile.<br />
 - Focus on AEB only.<br />
 - Limited weather variation.<br />
