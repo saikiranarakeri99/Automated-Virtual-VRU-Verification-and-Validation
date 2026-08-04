@@ -31,9 +31,9 @@ The objective is to reduce manual scenario creation while providing a repeatable
 
 
 <h3>Key Outcomes:</h3>
-- **Outdoor:** Tests pass for speed <5.5 m/s (TTC>1s, no collision);<br />
-- **Indoor:** Radar model limitations on skeletal VRUs hinder the tests.<br />
-- Automation: Python generation file -> execute -> simulate -> log data -> KPI validation
+Outdoor: Tests pass for speed <5.5 m/s (TTC>1s, no collision)<br />
+Indoor: Radar model limitations on skeletal VRUs hinder the tests.<br />
+Automation: Python generation file -> execute -> simulate -> log data -> KPI validation<br />
 
 <h3>Pre-Requisites</h3>
 1. CARLA UE5, version 0.10: https://carla-ue5.readthedocs.io/en/latest/<br />
