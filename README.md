@@ -1,6 +1,11 @@
 # Automated-Virtual-VRU-Verification-and-Validation
 
+Author: Saikiran Arakeri, HAN University of Applied Sciences
+E-mail: saikiranarakeri99@gmail.com
+
 Master's thesis project (HAN UAS, CORDS-VTS): Reproducible, open-source workflow for Vulnerable Road Users (VRU) safety Verification & Validation (V&V) in autonomous systems using CARLA 10.0 + ScenarioRunner. AEB tests are performed in outdoor and indoor scenarios via parameterized OpenSCENARIO files, KPIs are validated and fault injection is perfomed.
+
+
 
 **Key Outcomes:**
 -**Outdoor:** Tests pass for speed <5.5 m/s (TTC>1s, no collision);
